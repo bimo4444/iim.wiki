@@ -7,5 +7,6 @@
 <br>
 <br/>using System.Linq;
 <br/>using DevExpress.Xpf.Grid;
+<br/>using Ninject;
 <br/>
 <br/>
